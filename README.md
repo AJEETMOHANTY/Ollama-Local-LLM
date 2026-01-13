@@ -1,4 +1,4 @@
-# Ollama LLM Streamlit App 🚀
+# Ollama LLM Streamlit App
 
 A lightweight Streamlit web application that allows users to interact with a **locally running Large Language Model (LLM)** using **Ollama**.  
 This project demonstrates how to integrate a frontend UI with a locally hosted AI model for prompt-based text generation.
@@ -35,13 +35,6 @@ The project focuses on **local inference**, meaning no cloud APIs or paid servic
 4. The model generates a response
 5. The response is displayed in the UI
 
-## Project Structure
-ollama-streamlit-app/
-│
-├── app.py # Main Streamlit application
-├── README.md # Project documentation
-├── requirements.txt # Python dependencies
-
 ## Installation & Setup
 1. Clone the repository
 ```bash
@@ -61,7 +54,9 @@ source venv/bin/activate
 ```
 
 3. Install dependencies
+```bash
 pip install -r requirements.txt
+```
 
 ## Prerequisites
 Make sure Ollama is installed and running.
